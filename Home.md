@@ -1,6 +1,7 @@
 Welcome to the HydroCloud wiki!
 
 ## Branches
+I'm trying to follow this model by [Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/).
 * Master: this holds the latest stable version. Everything merges to this branch.
 * gh-pages: this is identical copy of Master that is hosted live at [mroberge.github.io/HydroCloud](http://mroberge.github.io/HydroCloud)
 * hotfix: a branch by this name is created whenever a bug is discovered that needs immediate attention. Once this branch is stable, it should be merged back into Master and then deleted.
