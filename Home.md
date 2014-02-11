@@ -1,7 +1,7 @@
 Welcome to the HydroCloud wiki!
 
 ## Branches
-I'm trying to follow the simple workflow used by [GitHub](http://scottchacon.com/2011/08/31/github-flow.html):
+I'm trying to follow the [simple workflow](https://help.github.com/articles/github-flow-in-the-browser) used by [GitHub](http://scottchacon.com/2011/08/31/github-flow.html):
 * **Master:** this holds the latest stable version and should always be ready to deploy. Everything merges to this branch.
 * **gh-pages:** this is identical copy of Master that is hosted live at [mroberge.github.io/HydroCloud](http://mroberge.github.io/HydroCloud)
 
