@@ -11,4 +11,4 @@ I'm trying to follow the simple workflow used by GitHub:
 + four spaces instead of tabs.
 + remove all extra whitespace.
 + declare each variable with its own var
-+ follow "Idiomatic Javascript".
++ follow "[Idiomatic Javascript](https://github.com/necolas/idiomatic-js)".
