@@ -8,7 +8,7 @@ I'm trying to follow the simple workflow used by GitHub:
 
 # Style Guide
 
-+four spaces instead of tabs.
-+remove all extra whitespace.
-+declare each variable with its own var
-+follow "Idiomatic Javascript".
++ four spaces instead of tabs.
++ remove all extra whitespace.
++ declare each variable with its own var
++ follow "Idiomatic Javascript".
