@@ -2,8 +2,8 @@ Welcome to the HydroCloud wiki!
 
 #HydroCloud Instructions
 
-+## Map
-+### Graph
-+ Stats
-+ ? (help)
++ ## Map
++ ### **Graph**
++ **Stats**
++ **?** (help)
 
