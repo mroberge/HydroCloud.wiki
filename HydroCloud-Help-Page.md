@@ -12,3 +12,5 @@ Welcome to the HydroCloud wiki!
 
 ![list-alt icon](https://image.flaticon.com/icons/png/32/25/25463.png) **Legend:** The legend can be toggled on and off by clicking on the legend symbol at the bottom right corner of the control bar. Each site that has been selected will be listed here. Some sites may not have stream discharge for the dates requested. These will show up in the legend, but will not have a line in the graph view.
 
+
+Icons on this page are designed by Freepik from www.flaticon.com
