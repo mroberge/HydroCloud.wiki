@@ -1,4 +1,3 @@
-# Add a hydrograph to your website
 It's easy to add the same interactive stream hydrographs used in HydroCloud in your own website. The graphs all use javascript and the [D3](https://d3js.org/) library. 
 
 **How to use:**
