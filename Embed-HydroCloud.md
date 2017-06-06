@@ -8,5 +8,5 @@ The easiest way to include the mapping and graphing capabilities of hydrocloud i
 You can see an example [here](http://hydrocloud.org/example-iframe.html).
 
 ### Some things to keep in mind:
-* The hydrocloud website works best in a size that is larger than 300 x 300, so set the width and height properties accordingly.
-* Set a message inside of the iframe in case your users browser cannot support iframes.
+* The hydrocloud website works best when it is larger than 300 x 300, so set the width and height properties accordingly.
+* Place a message inside of the iframe in case your users' browser cannot support iframes.
