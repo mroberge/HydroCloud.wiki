@@ -1,4 +1,4 @@
-# Branches
+## Branches
 
 I'm trying to follow the [simple workflow](https://help.github.com/articles/github-flow-in-the-browser/) used by [GitHub](http://scottchacon.com/2011/08/31/github-flow.html):
 
@@ -6,7 +6,7 @@ I'm trying to follow the [simple workflow](https://help.github.com/articles/gith
 + **gh-pages:** this is an identical copy of Master that is hosted live at [mroberge.github.io/HydroCloud](http://mroberge.github.io/HydroCloud/)
 + **all other branches:** Every time you want to add a new feature or fix a bug, create a new branch from Master with a descriptive name. Commit to it frequently. Once it passes all tests and is ready to go, submit a pull request to Master. I will then merge it with Master and merge it again to gh-pages to deploy. I could use gh-pages as the Master, but it is such a standard convention to have the main branch be called 'Master' that I would rather spend a minute every time I deploy rather than break with this convention.
 
-# Style Guide
+## Style Guide
 
 + four spaces instead of tabs.
 + remove all extra whitespace.
