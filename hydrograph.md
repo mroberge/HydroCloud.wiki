@@ -43,4 +43,4 @@ graphDiv.datum(myData);
 graphDiv.call(myChart);
 ```
 
-  Take a look at [example.html](hydrocloud.org/example.html) for a working copy!
+  Take a look at [example.html](https://hydrocloud.org/example.html) for a working copy!
