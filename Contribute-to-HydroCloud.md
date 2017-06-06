@@ -12,13 +12,12 @@ Whether you fork this repo or not, you are going to need to download the files t
 
 Now that you have a local copy of the files, you will want to:
 
-* **Edit the files!** I personally have been using [WebStorm](https://www.jetbrains.com/webstorm/) as my IDE. It contains a built-in local webserver, works well, and has a free academic license. I've also happily used [Aptana Studio](http://www.aptana.com/) and then there is [VS Code](https://code.visualstudio.com/) which I've used, but I'm less familiar with. All of these IDE's can create a local server so that you can see what the webpages look like once they are deployed.
+* **Edit the files!** I personally have been using [WebStorm](https://www.jetbrains.com/webstorm/) as my IDE. It contains a built-in local webserver, works well, and has a free academic license. I've also happily used [Aptana Studio](http://www.aptana.com/) and [VS Code](https://code.visualstudio.com/).
 
-If you are interested in contributing your improvements to the larger project (it's easy!), you will need to use Git. If you are unfamiliar with this wonderful tool, GitHub makes it easy to learn with their [wonderful guides](https://help.github.com/desktop/guides/). If you are familiar with Git, then the next steps in quick secession are:
+If you are interested in contributing your improvements to the larger project (it's easy!), you will need to use Git. If you are unfamiliar with this wonderful tool, GitHub makes it easy to learn with their [excellent guides](https://help.github.com/desktop/guides/). If you are familiar with Git, then the next steps in quick secession are:
 
 * **Create a Branch!** You should try to only make one discreet improvement at a time, and give the branch a descriptive name, like `Add-Australian-Stream-Gages` or `Calculate-more-statistics`. 
 * **Commit Frequently!** I try to make commits that are only a few lines long and which are connected logically. It's better IMO if the commit only affects one file at a time too. This makes it less likely that your commits will conflict with someone else's, and makes it easier to merge commits if they do. And make sure that your commit message explains what you did!
 
-Finally, once all of your changes are working, or even if they aren't working, but you want everybody else to know that you are working on the project, it is time to:
-
-* **Submit a Pull Request!** 
+Finally, let everyone know that you are working on the project. To do this, simply:
+* **Submit a Pull Request!** There is no need to wait until your suggested changes are perfect, simply submit the pull request with a note that your fork is not ready to merge yet. The pull request will put your work on everybody's radar, and GitHub will provide a fancy forum for people to discuss your changes.
