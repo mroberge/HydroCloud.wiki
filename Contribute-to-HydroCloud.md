@@ -1,4 +1,4 @@
-There are several ways that you can contribute to this project. If you have an idea for a feature, or if you found a bug, or if you have a complaint, then the easiest way to contribute is to:
+There are several ways that you can contribute to this project. If you have an idea for a feature, [have a dataset you want to add](https://github.com/mroberge/HydroCloud/wiki/Adding-More-Data-Providers), if you found a bug, or if you have a complaint, then the easiest way to contribute is to:
 
 * **File an [issue](https://github.com/mroberge/HydroCloud/issues)!** This link will take you to the issue list. Click on the green 'New Issue' button, and explain as much as you can.
 
