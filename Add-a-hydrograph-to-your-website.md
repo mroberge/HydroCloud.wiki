@@ -42,4 +42,4 @@ graphDiv.datum(myData);
 graphDiv.call(myChart);
 ```
 
-  Take a look at [example-hydrograph.html](http://hydrocloud.org/example-hydrograph.html) for a working copy!
+  Take a look at [example-hydrograph.html](http://mroberge.github.io/HydroCloud/example-hydrograph.html) for a working copy!
