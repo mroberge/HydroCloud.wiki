@@ -11,5 +11,5 @@ You can see an example [here](http://hydrocloud.org/example-iframe.html).
 * The hydrocloud website works best when it is larger than 300 x 300, so set the width and height properties accordingly.
 * Place a message inside of the iframe in case your users' browser cannot support iframes.
 
-# Jupyter Notebooks
-HydroCloud can also be used with 
+## Jupyter Notebooks
+You can also embed HydroCloud into [Jupyter Notebooks]() for a reproducible approach to hydrologic data science! 
